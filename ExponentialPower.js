@@ -1513,7 +1513,7 @@ class Popups {
                                 getTextResource(TextResource.Lifetime) + Utils.getMath(`\\quad\\max\\dot{\\rho}=${max_drho.toString(5)}`),
                                 getTextResource(TextResource.Publication) + Utils.getMath(`\\quad\\max\\dot{\\rho}=${publication_max_drho.toString(5)}`),
                                 Utils.getMath(`\\text{${getTextResource(TextResource.Total)} }\\rho =${total_rho}`),
-                                `\\text{${version}}`
+                                Utils.getMath(`\\text{${version}}`)
                             ].join("\\\\")
                         }
                     })
