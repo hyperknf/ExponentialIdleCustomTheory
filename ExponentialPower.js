@@ -18,7 +18,7 @@ import { ui } from "./api/ui/UI"
     e_5 approximation: Sequential Limits (official custom theory), Xelaroc
 
     < version >
-    v1.3.3d
+    v1.3.3e
 
     < downloads >
     https://theory.hyperknf.com/ExponentialPower.js
