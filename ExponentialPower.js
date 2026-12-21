@@ -1386,7 +1386,7 @@ var /*getEquationOverlay*/ TEMP_FIX = _ => {
     ]
     const grid = ui.createGrid({
         inputTransparent: true,
-        cascadeInputTransparent: true,
+        cascadeInputTransparent: false,
         children,
         onTouched: event => {
             if (event.type != TouchType.PRESSED) return
