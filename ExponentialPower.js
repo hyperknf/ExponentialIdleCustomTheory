@@ -1353,7 +1353,7 @@ var getInverseEDisplay = E => {
     return `${(10 / base).toString(2)}e${(-(exponent + 1)).toString(0)}`
 }
 
-var getEquationOverlay = _ => {
+var /*getEquationOverlay*/ TEMP_FIX = _ => {
     const children = [
         ui.createLatexLabel({
             text: version,
@@ -1393,7 +1393,7 @@ var getEquationOverlay = _ => {
             tap_count++
         }
     })
-    return // grid
+    return grid
 }
 
 var getInternalState = () => JSON.stringify({
