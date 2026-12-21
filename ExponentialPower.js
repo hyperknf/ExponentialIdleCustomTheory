@@ -1393,7 +1393,7 @@ var getEquationOverlay = _ => {
             tap_count++
         }
     })
-    return grid
+    return // grid
 }
 
 var getInternalState = () => JSON.stringify({
