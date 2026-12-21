@@ -354,7 +354,7 @@ var getDescription = language => {
     return (descriptions[language] ?? descriptions.en).join("\n")
 }
 var authors = "HyperKNF"
-var version = "v1.3.3d"
+var version = "v1.3.3e"
 
 const currency2text = ["δ", "\\delta"]
 
@@ -677,7 +677,7 @@ var initialize = () => {
         unlockCurrency2.maxLevel = 1
     }
 
-    {
+    /*{
         let getDesc = level => `${
             getTextResource(settings.display_overlay.max_drho ? TextResource.Disable : TextResource.Enable)
         } ${getTextResource(TextResource.Settings.MaxDrhoDisplay)}`
@@ -720,7 +720,7 @@ var initialize = () => {
             settings_upgrades.lock_settings.level = 0
             settings.lock_settings = !settings.lock_settings
         }
-    }
+    }*/
 
     {
         let getDesc = level => getTextResource(TextResource.Statistics.Show)
@@ -1353,7 +1353,7 @@ var getInverseEDisplay = E => {
     return `${(10 / base).toString(2)}e${(-(exponent + 1)).toString(0)}`
 }
 
-var getEquationOverlay = _ => {
+/*var getEquationOverlay = _ => {
     const children = [
         ui.createLatexLabel({
             text: version,
@@ -1394,7 +1394,7 @@ var getEquationOverlay = _ => {
         }
     })
     return grid
-}
+}*/
 
 var getInternalState = () => JSON.stringify({
     version,
@@ -1512,7 +1512,8 @@ class Popups {
                                 Utils.getMath(`\\text{${getTextResource(TextResource.RecoveryTime)}}:\\quad${rfirst}`) + ":" + formatted_recovery_time.join(":"),
                                 getTextResource(TextResource.Lifetime) + Utils.getMath(`\\quad\\max\\dot{\\rho}=${max_drho.toString(5)}`),
                                 getTextResource(TextResource.Publication) + Utils.getMath(`\\quad\\max\\dot{\\rho}=${publication_max_drho.toString(5)}`),
-                                Utils.getMath(`\\text{${getTextResource(TextResource.Total)} }\\rho =${total_rho}`)
+                                Utils.getMath(`\\text{${getTextResource(TextResource.Total)} }\\rho =${total_rho}`),
+                                `\\text{${version}}`
                             ].join("\\\\")
                         }
                     })
